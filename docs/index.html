@@ -151,7 +151,7 @@
     <section>
         <h2>2. Information the App Uses</h2>
         <p><strong>Your music library.</strong> With your permission (media/audio access on Android, Music library access on iOS, or the folders you choose on desktop), the app reads the audio files on your device and their metadata (title, artist, album, artwork) so it can list and play them. This information stays on your device and is never uploaded by us.</p>
-        <p><strong>Your app data.</strong> Playlists, favorites, the playback queue, podcast subscriptions and downloads, lyrics you have loaded, and your settings are stored only on your device, in an encrypted local database.</p>
+        <p><strong>Your app data.</strong> Playlists, favorites, the playback queue, podcast subscriptions and downloads, lyrics you have loaded, servers you have saved, and your settings are stored only on your device, in an encrypted local database.</p>
         <p><strong>Microphone permission (Android only).</strong> Android requires this permission for the audio visualizer API that animates the visualizer from the music the app itself is playing. The app does not record, store or transmit any sound from your microphone.</p>
         <p><strong>Notifications.</strong> The app shows a media notification with playback controls while music or podcasts are playing.</p>
         <p><strong>Diagnostic logs.</strong> The app may keep technical logs on your device to help troubleshoot problems. They are not sent to us automatically.</p>
@@ -159,7 +159,7 @@
 
     <section>
         <h2>3. Advertising (free version on Android and iOS)</h2>
-        <p>The free version of Lumina Sound shows banner ads provided by <strong>Google AdMob</strong>. To serve and measure ads, Google may collect information such as your device's advertising identifier (the Android advertising ID, or the iOS IDFA only if you allow tracking), your IP address, device and app information, and your interactions with ads.</p>
+        <p>The free version of Lumina Sound shows banner ads and ads inside lists, provided by <strong>Google AdMob</strong>. To serve and measure ads, Google may collect information such as your device's advertising identifier (the Android advertising ID, or the iOS IDFA only if you allow tracking), your IP address, device and app information, and your interactions with ads.</p>
         <ul>
             <li><strong>Consent.</strong> In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent through Google's consent form before ads are requested. Where US state privacy laws apply, you can opt out of the sale or sharing of your personal information.</li>
             <li><strong>iOS tracking.</strong> On iOS the app asks for permission to track through Apple's App Tracking Transparency prompt. If you decline, you still see ads, but they are not personalized using the IDFA.</li>
@@ -193,7 +193,8 @@
             <li><strong>Podcasts:</strong> podcast search and top charts use Apple's public iTunes Search and podcast chart services, which receive your search terms (<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>). Podcast feeds and episodes are downloaded from each podcast's own hosting server.</li>
             <li><strong>Equalizer headphone profiles:</strong> when you look up a headphone model for AutoEQ, the app downloads its profile from the public <a href="https://github.com/jaakkopasanen/AutoEq" target="_blank" rel="noopener">AutoEq</a> project hosted on GitHub (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>).</li>
             <li><strong>Scrobbling (optional):</strong> if you connect a <a href="https://www.last.fm/legal/privacy" target="_blank" rel="noopener">Last.fm</a> or <a href="https://metabrainz.org/privacy" target="_blank" rel="noopener">ListenBrainz</a> account in Settings, the app sends the title, artist, album and time of the tracks you play to that account. Your session key or user token is stored only on your device, and you can disconnect at any time.</li>
-            <li><strong>Streams you open:</strong> when you play an audio link you enter, the app connects to the server hosting it.</li>
+            <li><strong>Links and servers you open:</strong> when you play an audio link, or browse, play or download songs from a server whose address you enter, the app connects directly to that server. Saved addresses are stored only on your device.</li>
+            <li><strong>AI mixes (optional):</strong> this feature is off until you set up your own AI server. When you ask for a mix, the app sends to that server your request, the genre names in your library, any artists from your library that you mention, and your app language. If a request needs a second try, it also sends how many songs matched. Song titles and audio files are not sent, and nothing is sent to us. The server address and optional API key are stored only on your device, in the encrypted database. If the server you choose is run by someone else, their privacy policy applies.</li>
             <li><strong>Payments, ads and analytics:</strong> Google Play, the Apple App Store, <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a>, <a href="https://dodopayments.com/privacy-policy" target="_blank" rel="noopener">Dodo Payments</a>, <a href="https://www.lemonsqueezy.com/privacy" target="_blank" rel="noopener">Lemon Squeezy</a> (earlier license keys), Google AdMob and Google Analytics for Firebase, as described in this policy.</li>
         </ul>
         <p>We do not sell your personal information. We do not use crash-reporting SDKs.</p>
@@ -206,6 +207,7 @@
             <li>On iOS, change tracking permission in <strong>Settings → Privacy &amp; Security → Tracking</strong>. On Android, you can reset or delete your advertising ID in your device's Google settings.</li>
             <li>Grant or revoke media, Music library and microphone permissions from your device's system settings.</li>
             <li>Disconnect Last.fm or ListenBrainz scrobbling at any time from the app's Settings.</li>
+            <li>Turn off the AI assistant in Settings, and delete saved servers, at any time.</li>
             <li>Delete all data stored by the app by clearing its storage or uninstalling it.</li>
             <li>Depending on where you live (for example under the GDPR or US state laws), you may have rights to access, delete or object to the processing of your personal data. Because we do not hold your data on our servers, requests about advertising and analytics data are best directed to Google, but you can always contact us and we will help.</li>
         </ul>
